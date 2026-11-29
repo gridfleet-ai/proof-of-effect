@@ -1,0 +1,38 @@
+{
+  "name": "proof-of-effect",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Governance primitives for AI agents: hash-chained effect receipts, byte-bound human approvals, fail-closed gates, and a mutation harness that proves your gates can fail.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src/",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "mutate:self": "node scripts/mutate-self.mjs",
+    "scan": "node scripts/scan-secrets.mjs",
+    "check": "node --test && node scripts/mutate-self.mjs && node scripts/scan-secrets.mjs"
+  },
+  "keywords": [
+    "ai-agents",
+    "governance",
+    "audit",
+    "receipts",
+    "hash-chain",
+    "approvals",
+    "human-in-the-loop",
+    "fail-closed",
+    "mutation-testing"
+  ],
+  "author": "GridFleet LLC",
+  "license": "Apache-2.0"
+}
